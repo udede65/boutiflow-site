@@ -270,3 +270,24 @@ html .guide-intro h1 {
 .legal-body .article-cta .button{text-decoration:none}
 .legal-page>.tiny{margin-top:30px}
 @media(max-width:760px){.legal-body>h2,.legal-body section>h2{font-size:24px}.legal-body h3{font-size:18px}.legal-body p{font-size:15px}}
+/* Comparison and buying-guide pages (compare-build.mjs) */
+.answer-box{background:#fff;border:1.5px solid var(--navy);border-left:8px solid var(--yellow);border-radius:12px;padding:22px 26px;margin:22px 0 6px;max-width:64rem}
+.answer-box h2{font-size:1rem;letter-spacing:.5px;text-transform:uppercase;margin-bottom:8px}
+.answer-box p{margin:0;color:var(--navy);line-height:1.7}
+.compare-section{margin:10px 0 50px}
+.compare-section>h2{margin-bottom:22px}
+.compare-table{white-space:normal;font-size:.95rem;background:#fff;border:1px solid var(--line);border-radius:12px;min-width:560px}
+.compare-table.cols-5{min-width:760px}
+.compare-table th,.compare-table td{font-size:.95rem;line-height:1.5;padding:14px 16px;vertical-align:top;text-align:left;border:1px solid #e3e7e1}
+.compare-table thead th{background:var(--navy);color:#fff;font-weight:650}
+.compare-table thead th.ours{background:var(--yellow);color:var(--navy)}
+.compare-table tbody th{background:#f4f2ea;color:var(--navy);font-weight:650;width:22%}
+.compare-table td{color:#45566a}
+.source-note{margin-top:12px;max-width:66ch}
+.fit-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:0 0 60px}
+.fit-box{background:#f2f0e8;border:1px solid #cbd0ce;border-radius:14px;padding:24px 26px}
+.fit-box.fit-us{background:var(--green)}
+.fit-box h2{font-size:1.5rem;letter-spacing:-.5px;margin-bottom:12px}
+.fit-box ul{margin:0;padding-left:20px}
+.fit-box li{margin:8px 0;color:var(--navy);line-height:1.6}
+@media(max-width:760px){.fit-grid{grid-template-columns:1fr}.answer-box{padding:18px 18px}.compare-table th,.compare-table td{padding:11px 12px;font-size:.9rem}}
