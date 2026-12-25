@@ -21,7 +21,8 @@ document.querySelectorAll('a[data-action="download"]').forEach(link=>{
   status.className='tiny download-status';
   status.setAttribute('role','status');
   status.setAttribute('aria-live','polite');
-  link.parentElement.insertAdjacentElement('afterend',status);
+  // Outside a button row the status stays next to its button, so it never becomes a grid column.
+  (link.closest('.actions')||link).insertAdjacentElement('afterend',status);
   link.addEventListener('click',async event=>{
     if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey) return;
     event.preventDefault();
@@ -54,3 +55,10 @@ document.querySelectorAll('a[data-action="download"]').forEach(link=>{
     }
   });
 });
+
+// The app is iPhone only for now, so Android visitors get the free workbook as the main button.
+if(/Android/i.test(navigator.userAgent)){
+  const box=document.querySelector('.hero .actions');
+  const store=box?.querySelector('[data-action="app-store"]'),file=box?.querySelector('[data-action="download"]');
+  if(store&&file){store.className='text-link secondary-download';file.className='button yellow';box.prepend(file);}
+}
